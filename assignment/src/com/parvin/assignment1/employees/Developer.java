@@ -1,4 +1,4 @@
-package com.parvin.assignmentone.employees;
+package com.parvin.assignment1.employees;
 
 public class Developer extends Employee {
     private String programmingLanguage;

@@ -1,6 +1,6 @@
-package com.parvin.assignmentone.utilities;
+package com.parvin.assignment1.utilities;
 
-import com.parvin.assignmentone.employees.Employee;
+import com.parvin.assignment1.employees.Employee;
 
 /**
  * Provides utility methods for Employee objects.

@@ -1,7 +1,7 @@
 
-import com.parvin.assignmentone.employees.Developer;
-import com.parvin.assignmentone.employees.Manager;
-import com.parvin.assignmentone.utilities.EmployeeUtilities;
+import com.parvin.assignment1.employees.Developer;
+import com.parvin.assignment1.employees.Manager;
+import com.parvin.assignment1.utilities.EmployeeUtilities;
 
 public class AssignmentMain {
     public static void main(String[] args) {
